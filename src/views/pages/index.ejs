@@ -1,0 +1,15 @@
+<%- include('../partials/header') %>
+<main>
+    <ul>
+        <% notes.forEach(note => { %>
+            <li>
+                <b><%= note.title %></b> - <%= note.content %>
+                <a href="/edit/<%= note._id %>">Edytuj</a>
+                <form action="/delete/<%= note._id %>" method="POST" style="display:inline;">
+                    <button type="submit">Usuń</button>
+                </form>
+            </li>
+        <% }) %>
+    </ul>
+</main>
+<%- include('../partials/footer') %>

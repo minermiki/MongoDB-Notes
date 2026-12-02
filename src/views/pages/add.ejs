@@ -1,0 +1,10 @@
+<%- include('../partials/header') %>
+<main>
+    <h2>Dodaj notatkę</h2>
+    <form action="/add" method="POST">
+        <input type="text" name="title" placeholder="Tytuł" required><br>
+        <textarea name="content" placeholder="Treść"></textarea><br>
+        <button type="submit">Zapisz</button>
+    </form>
+</main>
+<%- include('../partials/footer') %>

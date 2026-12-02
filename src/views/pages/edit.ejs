@@ -1,0 +1,10 @@
+<%- include('../partials/header') %>
+
+<h2>Edytuj notatkę</h2>
+<form action="/edit/<%= note._id %>" method="POST">
+    <input type="text" name="title" value="<%= note.title %>" required><br>
+    <textarea name="content"><%= note.content %></textarea><br>
+    <button type="submit">Zapisz zmiany</button>
+</form>
+
+<%- include('../partials/footer') %>
